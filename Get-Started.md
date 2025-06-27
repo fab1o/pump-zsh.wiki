@@ -33,7 +33,7 @@ Now let’s say I make a change to my code.
 
 `push` - to push it to the remote repository. A shortcut for "git push"
 
-`glog -1` – Shows the latest Git log entry. `-1` means one log entry. 10 is the default.
+`glog -1` – Shows the latest Git log entry. `-1` means one log entry. `10` is the default.
 
 `co` – Switches branches. Run `co -h` for help.
 
